@@ -1,0 +1,113 @@
+CTA hooks flagged for keep/replace:
+
+[Homepage]
+- KEEP / REPLACE: Keep this home page useful before it grows.
+- KEEP / REPLACE: Turn home tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this home page.
+- KEEP / REPLACE: Make the next home action obvious before adding more.
+- KEEP / REPLACE: Give this home page a clear purpose before adding more.
+
+[About]
+- KEEP / REPLACE: Keep this about page useful before it grows.
+- KEEP / REPLACE: Turn about tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this about page.
+- KEEP / REPLACE: Make the next about action obvious before adding more.
+- KEEP / REPLACE: Give this about page a clear purpose before adding more.
+
+[Contact]
+- KEEP / REPLACE: Keep this contact page useful before it grows.
+- KEEP / REPLACE: Turn contact tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this contact page.
+- KEEP / REPLACE: Make the next contact action obvious before adding more.
+- KEEP / REPLACE: Give this contact page a clear purpose before adding more.
+
+[Local SEO]
+- KEEP / REPLACE: Stop paying for local seo you cannot explain.
+- KEEP / REPLACE: Make the next local seo report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful local seo work.
+- KEEP / REPLACE: Make the next local seo decision with the facts visible.
+- KEEP / REPLACE: Give local seo a job worth doing.
+
+[GMB Optimization]
+- KEEP / REPLACE: Stop paying for gmb optimization you cannot explain.
+- KEEP / REPLACE: Make the next gmb optimization report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful gmb optimization work.
+- KEEP / REPLACE: Make the next gmb optimization decision with the facts visible.
+- KEEP / REPLACE: Give gmb optimization a job worth doing.
+
+[Local Citations]
+- KEEP / REPLACE: Stop paying for local citations you cannot explain.
+- KEEP / REPLACE: Make the next local citations report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful local citations work.
+- KEEP / REPLACE: Make the next local citations decision with the facts visible.
+- KEEP / REPLACE: Give local citations a job worth doing.
+
+[Link Building]
+- KEEP / REPLACE: Stop paying for link building you cannot explain.
+- KEEP / REPLACE: Make the next link building report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful link building work.
+- KEEP / REPLACE: Make the next link building decision with the facts visible.
+- KEEP / REPLACE: Give link building a job worth doing.
+
+[Web Design]
+- KEEP / REPLACE: Stop paying for web design you cannot explain.
+- KEEP / REPLACE: Make the next web design report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful web design work.
+- KEEP / REPLACE: Make the next web design decision with the facts visible.
+- KEEP / REPLACE: Give web design a job worth doing.
+
+[Content Writing]
+- KEEP / REPLACE: Stop paying for content writing you cannot explain.
+- KEEP / REPLACE: Make the next content writing report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful content writing work.
+- KEEP / REPLACE: Make the next content writing decision with the facts visible.
+- KEEP / REPLACE: Give content writing a job worth doing.
+
+[Social Media Management]
+- KEEP / REPLACE: Stop paying for social media management you cannot explain.
+- KEEP / REPLACE: Make the next social media management report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful social media management work.
+- KEEP / REPLACE: Make the next social media management decision with the facts visible.
+- KEEP / REPLACE: Give social media management a job worth doing.
+
+[Google Ads]
+- KEEP / REPLACE: Stop paying for google ads you cannot explain.
+- KEEP / REPLACE: Make the next google ads report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful google ads work.
+- KEEP / REPLACE: Make the next google ads decision with the facts visible.
+- KEEP / REPLACE: Give google ads a job worth doing.
+
+[Website Maintenance]
+- KEEP / REPLACE: Stop paying for website maintenance you cannot explain.
+- KEEP / REPLACE: Make the next website maintenance report explain more than “done”.
+- KEEP / REPLACE: Keep generic scope from swallowing useful website maintenance work.
+- KEEP / REPLACE: Make the next website maintenance decision with the facts visible.
+- KEEP / REPLACE: Give website maintenance a job worth doing.
+
+[Topical Authority]
+- KEEP / REPLACE: Keep this topical authority page useful before it grows.
+- KEEP / REPLACE: Turn topical authority tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this topical authority page.
+- KEEP / REPLACE: Make the next topical authority action obvious before adding more.
+- KEEP / REPLACE: Give this topical authority page a clear purpose before adding more.
+
+[Industries]
+- KEEP / REPLACE: Keep this industries page useful before it grows.
+- KEEP / REPLACE: Turn industries tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this industries page.
+- KEEP / REPLACE: Make the next industries action obvious before adding more.
+- KEEP / REPLACE: Give this industries page a clear purpose before adding more.
+
+[Locations]
+- KEEP / REPLACE: Keep this locations page useful before it grows.
+- KEEP / REPLACE: Turn locations tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this locations page.
+- KEEP / REPLACE: Make the next locations action obvious before adding more.
+- KEEP / REPLACE: Give this locations page a clear purpose before adding more.
+
+[Blog Index]
+- KEEP / REPLACE: Keep this blog page useful before it grows.
+- KEEP / REPLACE: Turn blog tasks into one readable plan.
+- KEEP / REPLACE: Make local detail earn its place on this blog page.
+- KEEP / REPLACE: Make the next blog action obvious before adding more.
+- KEEP / REPLACE: Give this blog page a clear purpose before adding more.

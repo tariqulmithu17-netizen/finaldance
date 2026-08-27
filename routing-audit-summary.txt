@@ -1,0 +1,33 @@
+WHITE LOCAL SEO UK — FINAL FOLDER-BASED INTERNAL ROUTING AUDIT
+
+Status: PASS
+Generated HTML pages: 46
+Public routes mapped: 46
+All anchor hrefs scanned: 2318
+Internal page links checked: 1951
+Broken internal links: 0
+Routing violations: 0
+Canonicals checked: 46
+Open Graph URLs checked: 46
+Sitemap URLs checked: 46
+
+Required rule
+- Homepage physical file: /index.html
+- Every internal page physical file: /folder/index.html
+- Every internal page URL: root-relative /folder/ form
+- No internal page link may contain index.html or .html
+- No internal page link may use ../ or ../../
+- All linked internal routes must have a generated physical target
+
+Link contexts detected
+- Navigation: 474
+- Dropdown: 0
+- Buttons / CTAs: 120
+- Breadcrumbs: 0
+- Footer: 674
+- Contextual: 683
+- Other: 0
+
+Final result
+- Zero broken internal links: YES
+- Zero routing violations: YES

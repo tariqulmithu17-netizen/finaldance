@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "generated_html_pages": 46,
+  "routes": 46,
+  "all_anchor_hrefs_scanned": 2318,
+  "internal_page_links_checked": 1951,
+  "broken_internal_links": 0,
+  "routing_violations": 0,
+  "canonical_urls_checked": 46,
+  "og_urls_checked": 46,
+  "schema_placeholder_urls_matching_generated_routes": 213,
+  "sitemap_urls_checked": 46,
+  "context_counts": {
+    "navigation": 474,
+    "dropdown": 0,
+    "button_cta": 120,
+    "breadcrumb": 0,
+    "footer": 674,
+    "contextual": 683,
+    "other": 0
+  },
+  "broken": [],
+  "violations": []
+}
